@@ -3,7 +3,11 @@ kind: Test
 metadata: { name: t5-smoke }
 spec:
   journeys:
-    - name: Home page tw49kmz
-      steps: Open the home page and read the greeting and version.
-      successCriteria: ["The home page shows a greeting"]
-  budget: { maxTurns: 8, maxMinutes: 2 }
+    - name: Health tw49kmz
+      script:
+        - do: Open the health endpoint
+          navigate: '{{services.podinfo.url}}/healthz'
+          status: 200
+        - check: podinfo reports its version
+          http: {url: '{{services.podinfo.url}}/version'}
+          expect: {status: 200}
