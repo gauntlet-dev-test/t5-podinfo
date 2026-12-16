@@ -1,0 +1,130 @@
+apiVersion: gauntlet.dev/v1
+kind: Test
+metadata: { name: t5-smoke }
+spec:
+  journeys:
+    - name: Health loop tw49kmz
+      script:
+        - do: Open health page 1
+          navigate: '{{services.podinfo.url}}/healthz?i=1'
+          status: 200
+        - do: Open health page 2
+          navigate: '{{services.podinfo.url}}/healthz?i=2'
+          status: 200
+        - do: Open health page 3
+          navigate: '{{services.podinfo.url}}/healthz?i=3'
+          status: 200
+        - do: Open health page 4
+          navigate: '{{services.podinfo.url}}/healthz?i=4'
+          status: 200
+        - do: Open health page 5
+          navigate: '{{services.podinfo.url}}/healthz?i=5'
+          status: 200
+        - do: Open health page 6
+          navigate: '{{services.podinfo.url}}/healthz?i=6'
+          status: 200
+        - do: Open health page 7
+          navigate: '{{services.podinfo.url}}/healthz?i=7'
+          status: 200
+        - do: Open health page 8
+          navigate: '{{services.podinfo.url}}/healthz?i=8'
+          status: 200
+        - do: Open health page 9
+          navigate: '{{services.podinfo.url}}/healthz?i=9'
+          status: 200
+        - do: Open health page 10
+          navigate: '{{services.podinfo.url}}/healthz?i=10'
+          status: 200
+        - do: Open health page 11
+          navigate: '{{services.podinfo.url}}/healthz?i=11'
+          status: 200
+        - do: Open health page 12
+          navigate: '{{services.podinfo.url}}/healthz?i=12'
+          status: 200
+        - do: Open health page 13
+          navigate: '{{services.podinfo.url}}/healthz?i=13'
+          status: 200
+        - do: Open health page 14
+          navigate: '{{services.podinfo.url}}/healthz?i=14'
+          status: 200
+        - do: Open health page 15
+          navigate: '{{services.podinfo.url}}/healthz?i=15'
+          status: 200
+        - do: Open health page 16
+          navigate: '{{services.podinfo.url}}/healthz?i=16'
+          status: 200
+        - do: Open health page 17
+          navigate: '{{services.podinfo.url}}/healthz?i=17'
+          status: 200
+        - do: Open health page 18
+          navigate: '{{services.podinfo.url}}/healthz?i=18'
+          status: 200
+        - do: Open health page 19
+          navigate: '{{services.podinfo.url}}/healthz?i=19'
+          status: 200
+        - do: Open health page 20
+          navigate: '{{services.podinfo.url}}/healthz?i=20'
+          status: 200
+        - do: Open health page 21
+          navigate: '{{services.podinfo.url}}/healthz?i=21'
+          status: 200
+        - do: Open health page 22
+          navigate: '{{services.podinfo.url}}/healthz?i=22'
+          status: 200
+        - do: Open health page 23
+          navigate: '{{services.podinfo.url}}/healthz?i=23'
+          status: 200
+        - do: Open health page 24
+          navigate: '{{services.podinfo.url}}/healthz?i=24'
+          status: 200
+        - do: Open health page 25
+          navigate: '{{services.podinfo.url}}/healthz?i=25'
+          status: 200
+        - do: Open health page 26
+          navigate: '{{services.podinfo.url}}/healthz?i=26'
+          status: 200
+        - do: Open health page 27
+          navigate: '{{services.podinfo.url}}/healthz?i=27'
+          status: 200
+        - do: Open health page 28
+          navigate: '{{services.podinfo.url}}/healthz?i=28'
+          status: 200
+        - do: Open health page 29
+          navigate: '{{services.podinfo.url}}/healthz?i=29'
+          status: 200
+        - do: Open health page 30
+          navigate: '{{services.podinfo.url}}/healthz?i=30'
+          status: 200
+        - do: Open health page 31
+          navigate: '{{services.podinfo.url}}/healthz?i=31'
+          status: 200
+        - do: Open health page 32
+          navigate: '{{services.podinfo.url}}/healthz?i=32'
+          status: 200
+        - do: Open health page 33
+          navigate: '{{services.podinfo.url}}/healthz?i=33'
+          status: 200
+        - do: Open health page 34
+          navigate: '{{services.podinfo.url}}/healthz?i=34'
+          status: 200
+        - do: Open health page 35
+          navigate: '{{services.podinfo.url}}/healthz?i=35'
+          status: 200
+        - do: Open health page 36
+          navigate: '{{services.podinfo.url}}/healthz?i=36'
+          status: 200
+        - do: Open health page 37
+          navigate: '{{services.podinfo.url}}/healthz?i=37'
+          status: 200
+        - do: Open health page 38
+          navigate: '{{services.podinfo.url}}/healthz?i=38'
+          status: 200
+        - do: Open health page 39
+          navigate: '{{services.podinfo.url}}/healthz?i=39'
+          status: 200
+        - do: Open health page 40
+          navigate: '{{services.podinfo.url}}/healthz?i=40'
+          status: 200
+        - check: podinfo reports its version
+          http: {url: '{{services.podinfo.url}}/version'}
+          expect: {status: 200}
