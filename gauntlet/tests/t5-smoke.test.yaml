@@ -1,0 +1,9 @@
+apiVersion: gauntlet.dev/v1
+kind: Test
+metadata: { name: t5-smoke }
+spec:
+  journeys:
+    - name: Home page tw49kmz
+      steps: Open the home page and read the greeting and version.
+      successCriteria: ["The home page shows a greeting"]
+  budget: { maxTurns: 8, maxMinutes: 2 }
